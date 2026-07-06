@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>タイプ迎撃</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-item">SCORE <span id="score">0</span></div>
+    <div class="hud-item">LEVEL <span id="level">1</span></div>
+    <div class="hud-item" id="lives-wrap">LIVES <span id="lives">❤❤❤</span></div>
+  </div>
+
+  <div id="game-area"></div>
+
+  <div id="typed-indicator">&gt; <span id="typed-text"></span></div>
+
+  <div id="start-screen" class="overlay">
+    <h1>タイプ迎撃</h1>
+    <p>降ってくる単語をタイプして撃ち落とせ。</p>
+    <p class="hint">地面に着くとライフが1つ減る。ライフが0でゲームオーバー。</p>
+    <button id="start-btn">スタート (Enter)</button>
+  </div>
+
+  <div id="gameover-screen" class="overlay hidden">
+    <h1>GAME OVER</h1>
+    <p>スコア: <span id="final-score">0</span></p>
+    <p>最高レベル: <span id="final-level">1</span></p>
+    <button id="restart-btn">もう一度 (Enter)</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
